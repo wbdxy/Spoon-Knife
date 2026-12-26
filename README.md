@@ -12,7 +12,7 @@ For some more information on how to fork a repository, [check out our guide, "Fo
 
 这是一个用于练习 GitHub Fork 功能的示例仓库。
 
-## 学习目标
+## GitHub 学习目标
 
 - 学习如何 Fork 开源项目。
 - 学习如何通过 Pull Request 贡献代码。
