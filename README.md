@@ -8,11 +8,4 @@ After forking this repository, you can make some changes to the project, and sub
 
 For some more information on how to fork a repository, [check out our guide, "Forking Projects""](http://guides.github.com/overviews/forking/). Thanks! :sparkling_heart:
 
-## 中文说明
-
-这是一个用于练习 GitHub Fork 功能的示例仓库。
-
-## GitHub 开源协作学习目标
-
-- 学习如何 Fork 开源项目。
-- 学习如何通过 Pull Request 贡献代码。
+我喜欢GPT！
